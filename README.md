@@ -2120,7 +2120,7 @@ The following SQL creates a non-unique index named "idx_lastname" on the "LastNa
 CREATE INDEX idx_lastname
 ON Persons (LastName); 
 
-If you want to create
+If you want to create an index on a combination of columns
 
 
 
