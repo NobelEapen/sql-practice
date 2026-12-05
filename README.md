@@ -2125,6 +2125,6 @@ If you want to create an index on a combination of columns, you can list the col
 CREATE INDEX idx_lname_fname
 ON Persons (LastName, FirstName);
 
-
+DROP 
 
 
