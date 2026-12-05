@@ -2123,7 +2123,7 @@ ON Persons (LastName);
 If you want to create an index on a combination of columns, you can list the column names within the parentheses, separated by commas:
 
 CREATE INDEX idx_lname_fname
-ON Persons 
+ON Persons (LastName,
 
 
 
