@@ -2127,4 +2127,7 @@ ON Persons (LastName, FirstName);
 
 DROP INDEX Statement
 
+The DROP INDEX
+
+
 
