@@ -2131,7 +2131,7 @@ The DROP INDEX statement is used to remove an index.
 
 SQL Server:
 
-DROP
+DROP INDEX 
 
 
 
