@@ -2135,7 +2135,7 @@ DROP INDEX table_name.index_name;
 
 MySQL:
 
-
+ALTER
 
 
 
