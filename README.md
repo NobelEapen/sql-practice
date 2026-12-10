@@ -2140,6 +2140,6 @@ DROP INDEX index_name;
 
 MS Access:
 
-DROP INDEX index_name ON table_name
+DROP INDEX index_name ON table_name;
 
 
