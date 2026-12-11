@@ -2142,4 +2142,20 @@ MS Access:
 
 DROP INDEX index_name ON table_name;
 
+DB2
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
