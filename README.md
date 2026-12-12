@@ -2146,7 +2146,7 @@ DB2/Oracle:
 
 DROP INDEX index_name; 
 
-SQL AUTO
+SQL AUTO INCREMENT Field
 
 
 
