@@ -2148,7 +2148,7 @@ DROP INDEX index_name;
 
 **SQL AUTO INCREMENT Field**
 
-An 
+An auto-increment
 
 
 
