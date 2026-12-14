@@ -2148,7 +2148,34 @@ DROP INDEX index_name;
 
 **SQL AUTO INCREMENT Field**
 
-An auto-increment
+An auto-increment Field
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
