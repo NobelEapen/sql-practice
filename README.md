@@ -2148,7 +2148,7 @@ DROP INDEX index_name;
 
 **SQL AUTO INCREMENT Field**
 
-An auto-increment Field
+An auto-increment Field is a numeric column that automatically
 
 
 
