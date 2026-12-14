@@ -2150,7 +2150,7 @@ DROP INDEX index_name;
 
 An auto-increment Field is a numeric column that automatically generates a unique number, when a new record is inserted into a table.
 
-The 
+The auto-increment field 
 
 
 
