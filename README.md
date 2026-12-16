@@ -2152,7 +2152,7 @@ An auto-increment Field is a numeric column that automatically generates a uniqu
 
 The auto-increment field is typically the PRIMARY KEY field that we want to automatically be assigned a unique number,  every time a new record is inserted.
 
-Syntax 
+Syntax for MySQL
 
 
 
