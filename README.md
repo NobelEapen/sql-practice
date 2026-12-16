@@ -2150,9 +2150,9 @@ DROP INDEX index_name;
 
 An auto-increment Field is a numeric column that automatically generates a unique number, when a new record is inserted into a table.
 
-The auto-increment field is typically the PRIMARY KEY field that we want to automatically be assigned a unique number,  every time a new record is inserted
+The auto-increment field is typically the PRIMARY KEY field that we want to automatically be assigned a unique number,  every time a new record is inserted.
 
-
+Syntax 
 
 
 
