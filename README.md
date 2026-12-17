@@ -2154,7 +2154,7 @@ The auto-increment field is typically the PRIMARY KEY field that we want to auto
 
 Syntax for MySQL
 
-MySQL uses 
+MySQL uses the 
 
 
 
