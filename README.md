@@ -2156,7 +2156,7 @@ Syntax for MySQL
 
 MySQL uses the AUTO_INCREMENT keyword to perform an auto-increment feature.
 
-The following SQL 
+The following SQL defines 
 
 
 
