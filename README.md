@@ -2156,7 +2156,7 @@ Syntax for MySQL
 
 MySQL uses the AUTO_INCREMENT keyword to perform an auto-increment feature.
 
-The following SQL defines the "Personid" column 
+The following SQL defines the "Personid" column to 
 
 
 
