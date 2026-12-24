@@ -2159,7 +2159,7 @@ MySQL uses the AUTO_INCREMENT keyword to perform an auto-increment feature.
 The following SQL defines the "Personid" column to be an auto-increment primary key field in the "Persons" table:
 
 CREATE TABLE Persons (
- Personid 
+ Personid int 
 
 
 
