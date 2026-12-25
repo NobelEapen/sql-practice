@@ -2160,7 +2160,7 @@ The following SQL defines the "Personid" column to be an auto-increment primary 
 
 CREATE TABLE Persons (
  Personid int AUTO_INCREMENT PRIMARY KEY,
- LastName varchar
+ LastName varchar(255)
 
 
 
