@@ -2165,7 +2165,7 @@ CREATE TABLE Persons (
  Age int
 );
 
-The default starting 
+The default starting value 
 
 
 
