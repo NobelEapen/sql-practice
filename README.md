@@ -2165,7 +2165,7 @@ CREATE TABLE Persons (
  Age int
 );
 
-The default starting value for 
+The default starting value for AUTO_INCREMENT 
 
 
 
